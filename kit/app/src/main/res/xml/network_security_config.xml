@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- http in chiaro serve solo per l'IA sul tuo PC (Ollama / LM Studio nella rete di casa):
+     l'app non apre altre connessioni http oltre all'indirizzo che scrivi tu. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
