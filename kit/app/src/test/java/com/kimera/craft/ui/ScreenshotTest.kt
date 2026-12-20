@@ -79,7 +79,7 @@ class ScreenshotTest {
 
     @Test fun imageCrop() {
         assumeTrue(out != null)
-        val src = File("/home/user/F0/KimeraCraft/app/src/main/res/drawable-nodpi/cn_knife.webp")
+        val src = File("src/main/res/drawable-nodpi/cn_knife.webp") // percorso relativo al modulo app/
         assumeTrue(src.exists())
         val uri = fixture("foto.webp", src.readBytes())
         compose.setContent {
@@ -93,7 +93,7 @@ class ScreenshotTest {
 
     @Test fun imageEditor() {
         assumeTrue(out != null)
-        val src = File("/home/user/F0/KimeraCraft/app/src/main/res/drawable-nodpi/cn_knife.webp")
+        val src = File("src/main/res/drawable-nodpi/cn_knife.webp") // percorso relativo al modulo app/
         assumeTrue(src.exists())
         val uri = fixture("foto2.webp", src.readBytes())
         compose.setContent {

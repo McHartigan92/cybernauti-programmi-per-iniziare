@@ -15,8 +15,10 @@ InnerTune e gli altri progetti citati nei sorgenti) sono mantenute.
 
 ## Modifiche (GPL-3.0, sezione 5a)
 
-Modificato da **Cybernauti** a partire dal **22/11/2026**. La cronologia Git del repository registra ogni
-modifica rispetto al codice originale (il primo commit di `CybernautiMusica/` è l'importazione non modificata).
+Modificato da **Cybernauti** a partire dal **22/11/2026**. In questo repository pubblico il codice arriva già
+modificato: l'elenco completo dei file aggiunti, modificati e tolti rispetto ai commit qui sopra, con la spiegazione
+di ogni modifica, è nel [`README.md`](README.md#cosa-ha-cambiato-cybernauti-file-per-file), insieme ai comandi per
+rifare il confronto da soli. Nei sorgenti ogni punto cambiato contiene la parola "Cybernauti".
 
 - 22/11/2026: nuova identità: nome "Cybernauti Musica", identificativo `it.cybernauti.musica`,
   icona (Nauti con le cuffie), palette e carattere Cybernauti (Space Grotesk).
@@ -24,6 +26,8 @@ modifica rispetto al codice originale (il primo commit di `CybernautiMusica/` è
 - 22/11/2026: rimossi il controllo "build ufficiale" e il controllo aggiornamenti verso SimpMusic.
 - 22/11/2026: rimossi il modulo `vivoAndroidApp` e la cartella `fastlane`; il JDK 21 non è più vincolato
   al produttore Microsoft.
+- 06/12/2026: per la copia pubblica tolti anche `.github/`, `.claude/`, `CLAUDE.md`, `skills-lock.json` e
+  `.gitmodules` (il sottomodulo `core` è incluso nella cartella `core/`).
 - 22/11/2026: nuova icona (artwork Cybernauti in `asset/cybernauti-musica-icona.webp`).
 - 22/11/2026: tolti i popup promozionali (recensioni, stelle su GitHub, blog, condivisione testi),
   le notifiche del blog e le voci autore/social/donazioni nelle Impostazioni; testi dell'interfaccia
@@ -37,6 +41,8 @@ modifica rispetto al codice originale (il primo commit di `CybernautiMusica/` è
 - 22/11/2026: preferiti ordinabili "Più recenti" / "Per artista" (raggruppati, anche per Riproduci tutto e Casuale)
   e tasto "Importa": brani trovati con Shazam (riconosciuti in Cerca o condivisi dall'app Shazam)
   e preferiti da SimpMusic.
+
+- 12/2026: icona del launcher aggiornata (Nauti con le cuffie e le note musicali).
 
 ## Licenze di terze parti aggiunte
 

@@ -1,4 +1,6 @@
-# Cybernauti — Specifica (v0.1, solo progettazione)
+# Cybernauti Musica — Specifica (v0.1, progetto iniziale)
+
+> Documento scritto prima di cominciare (novembre 2026): resta come traccia delle scelte. Lo stato attuale è nel [`README.md`](README.md).
 
 > Stato: **nessun codice scritto**. Questo documento fissa cosa l'app fa, cosa non fa
 > e cosa serve per restare GPLv3. Il codice partirà da un fork di SimpMusic.

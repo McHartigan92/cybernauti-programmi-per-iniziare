@@ -31,7 +31,7 @@ android {
         logger.warn(
             "\n⚠ CyberNautiKit: chiave di firma mancante (keystore/kimeracraft-debug.keystore).\n" +
                 "  L'APK verrà firmato con un'altra chiave e NON si installerà come aggiornamento:\n" +
-                "  copia la chiave salvata in KimeraCraft/keystore/kimeracraft-debug.keystore.\n",
+                "  crea una tua chiave e mettila in keystore/kimeracraft-debug.keystore (vedi README).\n",
         )
     }
 

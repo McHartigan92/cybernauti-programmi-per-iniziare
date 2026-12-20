@@ -8,6 +8,4 @@ captures/
 *.apk
 *.aab
 *.keystore
-# eccezione voluta (autorizzata dal proprietario): chiave di firma di prova dell'app, nel repo privato
-!keystore/kimeracraft-debug.keystore
 *.jks
